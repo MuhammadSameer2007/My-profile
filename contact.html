@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html >
+<head>
+
+<title>Contact Me</title>
+ <link rel="stylesheet" href="./style.css">
+
+
+</head>
+
+<body>
+
+<!-- Navigation bar -->
+<div class="navbar">
+    <a href="Assignment.html">Home</a>
+        <a href="profile.html">Personal Profile</a>
+        <a href="goals.html">Career Goals</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact Us</a>
+</div>
+
+<div class="contact-container">
+    <h1>Contact Me</h1>
+
+    <form class="contact-form" id="contactForm">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Subject</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Write your message..."></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="contact-details">
+        <p><b>Contact Details</b></p>
+        <p>Email: <a href="mailto:muhammadsameerzaheer.2007@gmail.com">your-email@example.com</a></p>
+        <p>Phone: (123) 456-7890</p>
+    </div>
+</div>
+
+<script>
+    // Select the form
+    const form = document.getElementById('contactForm');
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent default form submission
+
+        // Get input values
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        // Validation checks
+        if (name === '') {
+            alert('Please enter your name.');
+            return;
+        }
+
+        if (!email.includes('@')) {
+            alert('Please enter a valid email.');
+            return;
+        }
+
+        if (message.length < 10) {
+            alert('Message must be at least 10 characters long.');
+            return;
+        }
+
+        // If all validations pass
+        alert('Thanks! Your response has been recorded.');
+
+        // Optional: reset the form
+        form.reset();
+    });
+</script>
+
+
+ <div class="navbar2" style="position: static;">
+      
+        <p id="footerText">@Copyright | Muhammad Sameer | 2025<br><br>
+            <a href="https://github.com/">Github</a>
+        <a href="https://www.linkedin.com/feed/">Linkedin</a>
+        <a href="contact.html">Contact Us</a>
+        </p>
+     
+        
+
+    </div>
+    </div>
+
+</body>
+</html>
